@@ -22,9 +22,9 @@
   <br/>
   <img src="https://img.shields.io/badge/✦%20Quote%20of%20the%20Day%20✦-7c3aed?style=flat-square&labelColor=1a1a2e" />
   <br/><br/>
-  <i>❝ Aku terima kekalahanku dari orang lain. Tapi, aku tidak sudi kalah dari diriku sendiri! ❞</i>
+  <i>❝ Setelah mendengar lagu itu, aku ingin menjadi shool idol seperti µ's. Membuatku ingin berjuang, berusaha, dan bekerjasama membuat keajaiban. Aku jadi merasa bahwa akupun pasti bisa melakukannya dan aku bisa mengubahnya dari diriku dulu. ❞</i>
   <br/>
-  <sub>— <b>Shirou Emiya</b> · <i>Fate/stay night: Unlimited Blade Works 2nd Season</i></sub>
+  <sub>— <b>Chika Takami</b> · <i>Love Live! Sunshine!!</i></sub>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6&height=2&width=60%" />
 </div>
