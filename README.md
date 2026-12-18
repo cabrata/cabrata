@@ -22,9 +22,9 @@
   <br/>
   <img src="https://img.shields.io/badge/✦%20Quote%20of%20the%20Day%20✦-7c3aed?style=flat-square&labelColor=1a1a2e" />
   <br/><br/>
-  <i>❝ Ketika ada yang menyatakan suka padamu, kamu akan merasa senang, geli, malu, tapi terasa nyaman di hati. ❞</i>
+  <i>❝ Kita semua hanya menari di atas telapak tangan Tuhan. ❞</i>
   <br/>
-  <sub>— <b>Rika Dobashi</b> · <i>Hatsukoi Limited</i></sub>
+  <sub>— <b>Otoko</b> · <i>Konohana Kitan</i></sub>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6&height=2&width=60%" />
 </div>
