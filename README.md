@@ -22,9 +22,9 @@
   <br/>
   <img src="https://img.shields.io/badge/✦%20Quote%20of%20the%20Day%20✦-7c3aed?style=flat-square&labelColor=1a1a2e" />
   <br/><br/>
-  <i>❝ Jika kita hanya melihat ke atas terus, kita akan kehilangan pijakan. ❞</i>
+  <i>❝ Jika kau menghindari pembicaraan yang tak penting, maka kau akan terhindar dari masalah yang tak penting. ❞</i>
   <br/>
-  <sub>— <b>Keishin Ukai</b> · <i>Haikyuu!!</i></sub>
+  <sub>— <b>Nozomu Itoshiki</b> · <i>Sayonara Zetsubou Sensei</i></sub>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6&height=2&width=60%" />
 </div>
