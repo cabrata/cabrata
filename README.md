@@ -22,9 +22,9 @@
   <br/>
   <img src="https://img.shields.io/badge/✦%20Quote%20of%20the%20Day%20✦-7c3aed?style=flat-square&labelColor=1a1a2e" />
   <br/><br/>
-  <i>❝ Kebahagiaan cuma akan jadi kebahagiaan jika semua orang membaginya. ❞</i>
+  <i>❝ Sepertinya suasana hatimu masih belum sembuh... tapi perasaanmu itu terlihat bagaikan berlian yang berkilau di antara berlian-berlian yang lain. ❞</i>
   <br/>
-  <sub>— <b>Nanana Ryuugajou</b> · <i>Ryuugajou Nanana no Maizoukin</i></sub>
+  <sub>— <b>Souhei Saikawa</b> · <i>Subete ga F ni Naru</i></sub>
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6&height=2&width=60%" />
 </div>
